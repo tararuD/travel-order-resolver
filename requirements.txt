@@ -1,0 +1,14 @@
+# Model
+torch==2.15.0
+transformers==5.27.1
+datasets==5.2.0
+accelerate==1.16.0
+seqeval==1.2.2
+numpy==2.5.5
+
+# Dictionary
+spacy==3.8.11
+
+# Graph
+neo4j==6.4.1
+python-dotenv==1.2.4

@@ -1,0 +1,41 @@
+id,text,departure,arrival,label,noisy
+1,je voudrais voyager a destination de Saint-Fons de Avenay-Val-D'Or,Avenay-Val-D'Or,Saint-Fons,VALID,0
+2,je veux me rendre jusqu'a Marolles-En-Hurepoix de Neuilly Porte Maillot RER E svp,Neuilly Porte Maillot RER E,Marolles-En-Hurepoix,VALID,0
+3,Le prochain train a partir de Montelimar a destination de Lyon Saint-Exupéry TGV demain matin,Montelimar,Lyon Saint-Exupéry TGV,VALID,0
+4,je pense partir jusqu'a vifoin de les essarts le qoi,les essarts le qoi,vifoin,VALID,1
+5,Quleles snt les optios Veuzan Sur Loire à Prunry ?,Veuzan Sur Loire,Prunry,VALID,1
+6,je pars de saint-pierre-d'albigny demain matin,,,INVALID,1
+7,Deklacement professonnel a prevoir entre Dannes  C amiers et Etappes.,Dannes  C amiers,Etappes,VALID,1
+8,combien coute un aller-retour,,,INVALID,0
+9,123abc xzptdk,,,INVALID,0
+10,J'aimerais me rendre en venant de Peyre En Aubrac en direction de Landrecies demain.,Peyre En Aubrac,Landrecies,VALID,0
+11,comment rejoindre Villejuif,,,INVALID,0
+12,J'aimerais aller en direction de Harfleur depuis Sermizelles - Vézelay la semaine prochaine,Sermizelles - Vézelay,Harfleur,VALID,0
+13,tu peux m'aider a reviser mes maths,,,INVALID,0
+14,comment aller a mztzenheim en pratant de le vzgen svp,le vzgen,mztzenheim,VALID,1
+15,Je voudrais voyager en direction de Malesherbes en partance de Garches - Marnes-la-Coquette le plus tot possible,Garches - Marnes-la-Coquette,Malesherbes,VALID,0
+16,y a-t-il des retards aujourd'hui,,,INVALID,0
+17,blblbl wxcvbn asdf wxcvbn wxcvbn,,,INVALID,0
+18,L'itineraire en partant de Châtellerault pour Aguilcourt - Variscourt.,Châtellerault,Aguilcourt - Variscourt,VALID,0
+19,je cherche a aller a desstination de trans en provence en partance de les laumes alésia le plus tot posssible.,les laumes alésia,trans en provence,VALID,1
+20,je pars de lamagistere demain matin,,,INVALID,1
+21,Réserve un billet de Reze pour Base Aérienne.,Reze,Base Aérienne,VALID,0
+22,lsitineraire vesr castillon la bataille a partir de brive la gaillarde ?,brive la gaillarde,castillon la bataille,VALID,1
+23,je dois me rendre a destination de L'Isthme en venant de Champtoce-Sur-Loire s'il vous plait,Champtoce-Sur-Loire,L'Isthme,VALID,0
+24,Y a-t-il un train en partance de Wacquemoulin vers Cosne-Cours-sur-Loire ?,Wacquemoulin,Cosne-Cours-sur-Loire,VALID,0
+25,Je pense partir a destination de Vérignon depuis Lézignan-Corbières cet apres-midi,Lézignan-Corbières,Vérignon,VALID,0
+26,le wifi marche dans le tgv,,,INVALID,0
+27,je vux me rendre en directiion de bouffémont   moisselles en partant de jonzac svp.,jonzac,bouffémont   moisselles,VALID,1
+28,Je voudrais rejoindre Sosppel a partir de L Joux s'il vous plait,L Joux,Sosppel,VALID,1
+29,il fait quel temps demain,,,INVALID,0
+30,je compte aller pour montpellier saint-roch depuis théoule-sur-mer s'il vous plait,théoule-sur-mer,montpellier saint-roch,VALID,1
+31,test asdf ipsum asdf wxcvbn,,,INVALID,0
+32,je souhaite voager en direction de Ychox au depart de Veuziin-Sur-Loire en premiere classe,Veuziin-Sur-Loire,Ychox,VALID,1
+33,le meilleur trajet de Mont-de-Marsan pour Preignac demain matin,Mont-de-Marsan,Preignac,VALID,0
+34,J'aimerais aller a Châlons-en-Champagne a partir de Eymoutiers Vassivière ce soir,Eymoutiers Vassivière,Châlons-en-Champagne,VALID,0
+35,je cherche le quai numero 3,,,INVALID,1
+36,je veux aller a Heiligenberg   Mollkirch,,,INVALID,1
+37,je pars de Aéroport Charles de Gaulle 2 TGV demain matin,,,INVALID,0
+38,le train a du retard c'est penible,,,INVALID,0
+39,le meilleur trajet au depart de Bruyeres-Sur-Oise a destination de Saint-Quentin-Fallavier la semaine prochaine.,Bruyeres-Sur-Oise,Saint-Quentin-Fallavier,VALID,0
+40,Je souhaite aller pour Canent des Maures en venant de Roinvillle.,Roinvillle,Canent des Maures,VALID,1

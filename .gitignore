@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+
+# Built by the scripts
+dataset/output/
+ner_model/trained*/
+
+# Raw SNCF timetables, too big for GitHub
+graph/data/gtfs/

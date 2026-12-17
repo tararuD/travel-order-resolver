@@ -1,0 +1,502 @@
+text
+- Je dois rejoindre {start_station} en partant de {end_station}.
+- Peux-tu me chercher un train de {start_station} à {end_station} ?
+Affiche les billets {start_station} vers {end_station}.
+Affiche les trains {start_station} vers {end_station}.
+Affiche {start_station} vers {end_station}.
+Aide-moi pour {start_station} {end_station}.
+Aide-moi à trouver {start_station} {end_station}.
+Aller de {start_station} à {end_station} pour acheter un monaco.
+Aller et retour de {start_station} vers {end_station}.
+Aller retour {start_station} {end_station}. C'est pour le travail.
+Aller simple ou aller-retour {start_station} {end_station} ?
+Aller à {end_station} en partant de {start_station}.
+Aller-retour dans la journée {start_station} {end_station}.
+Aller-retour express {start_station} {end_station}.
+Aller-retour {start_station} {end_station}.
+Alternative à {start_station} {end_station} ?
+Animaux acceptés {start_station} {end_station} ?
+Annulations sur {start_station} {end_station} ?
+Au secours je suis coincé à {start_station} trouvez-moi un retour vers {end_station}.
+Auriez-vous l'amabilité de m'indiquer les liaisons entre {start_station} et {end_station} ?
+Bagages autorisés {start_station} vers {end_station} ?
+Besoin d'aller de {start_station} vers {end_station}.
+Besoin d'un billet {start_station} {end_station}.
+Billet aller-retour {start_station} {end_station}.
+Billet retour inclus {start_station} {end_station}.
+Billet {start_station} {end_station}.
+Billets combinés {start_station} {end_station}.
+Billets de train {start_station} {end_station}.
+Billets disponibles {start_station} {end_station} ?
+Bus de remplacement {start_station} {end_station} ?
+C'est combien {start_station} vers {end_station} ?
+C'est pour aller de {start_station} à {end_station}.
+C'est quoi le tarif {start_station} {end_station} ?
+C'est quoi les horaires {start_station} vers {end_station} ?
+Carte de réduction valable {start_station} vers {end_station} ?
+Cherche train {start_station} {end_station}.
+Cherche un aller simple de {start_station} à {end_station}.
+Cherche un billet de {start_station} à {end_station}.
+Cherche un itinéraire de {start_station} à {end_station}.
+Cherche un train de {start_station} jusqu’à {end_station}.
+Cherche un train de {start_station} vers {end_station}.
+Cherche un train de {start_station} à {end_station} (mais pas forcément direct).
+Cherche un train de {start_station} à {end_station}.
+Cherche un trajet de {start_station} à {end_station}.
+Cherche un trajet {start_station} {end_station}.
+Cherche-moi les trains de {start_station} à {end_station}.
+Cherche-moi un billet de {start_station} à {end_station}.
+Cherche-moi un départ de {start_station} pour arriver à {end_station}.
+Cherche-moi un trajet de {start_station} à {end_station}.
+Cherche-moi {start_station} vers {end_station}.
+Cherchez {start_station} à {end_station}.
+Combien coûte le train {start_station} {end_station} ?
+Combien de temps dure le trajet {start_station} {end_station} ?
+Combien de temps faut-il pour aller de {start_station} à {end_station} ?
+Combien de temps pour aller de {start_station} à {end_station} ?
+Comment aller de {start_station} à {end_station} ?
+Comment aller de la {start_station} à {end_station} ?
+Comment me rendre de {start_station} à {end_station} ?
+Comment me rendre de temps faut-il pour aller de {start_station} à {end_station} ?
+Comment me rendre à {end_station} depuis la gare de {start_station} ?
+Comment rejoindre la {start_station} depuis celle de {end_station} ?
+Comment rejoindre {end_station} depuis {start_station} ?
+Comment rejoindre {start_station} depuis {end_station} ?
+Comment se déplacer de {start_station} à {end_station} ?
+Comment se déplacer de la {start_station} à {end_station} ?
+Comment se passe le trajet {start_station} {end_station} ?
+Comment se rendre de {start_station} à {end_station} ?
+Comment se rendre de la {start_station} à la gare du {end_station} ?
+Comment se rendre de la {start_station} à la {end_station} ?
+Comment se rendre de la {start_station} à {end_station} ?
+Comment se rendre à {start_station} en partant de {end_station} ?
+Comment voyager de {start_station} à {end_station} ?
+Comment voyager de {start_station} à {end_station} ?
+Comment voyager de la {start_station} à {end_station} ?
+Conditions d'échange {start_station} vers {end_station} ?
+Confirmation de réservation {start_station} {end_station}.
+Connexion {start_station} vers {end_station}.
+C’est quoi le meilleur train de {start_station} à {end_station} ?
+De {start_station} à {end_station}
+Depuis {start_station} je vais à {end_station} voir mon ami Albert.
+Depuis {start_station} jusqu'à {end_station}.
+Dernier train du soir {start_station} à {end_station} ?
+Direction {end_station} au départ de {start_station}.
+Dis-moi comment aller de {start_station} à {end_station}.
+Dis-moi les options de {start_station} à {end_station}.
+Dis-moi les trains de {start_station} pour {end_station}.
+Disponibilités pour {start_station} à {end_station} ?
+Dites-moi les trains {start_station} vers {end_station}.
+Donne les options {start_station} {end_station}.
+Donne-moi les horaires de {start_station} à {end_station}.
+Donne-moi les horaires {start_station} {end_station}.
+Donne-moi les options de {start_station} à {end_station}.
+Donne-moi les trains de {start_station} pour {end_station}.
+Donne-moi un itinéraire de {start_station} à {end_station}.
+Donne-moi un train de {start_station} à {end_station}.
+Donne-moi un train {start_station} à {end_station}.
+Donne-moi un trajet de {start_station} à {end_station}.
+Donnez-moi les trains {start_station} {end_station}.
+Double trajet {start_station} vers {end_station}.
+Durée du trajet {start_station} à {end_station} ?
+Départ {start_station} arrivée {end_station}.
+Déplacement professionnel à prévoir entre {start_station} et {end_station}.
+Emmène-moi de {start_station} à {end_station}.
+En direction de {end_station} depuis {start_station}.
+Est-ce qu'il y a un TGV {start_station} vers {end_station} ?
+Est-ce qu'il y a un départ depuis {start_station} pour aller voir mon ami à {end_station} ?
+Est-ce que le train {start_station} {end_station} accepte les chiens ?
+Est-ce que le train {start_station} {end_station} est direct ?
+Est-ce qu’il y a un train de {start_station} à {end_station} ?
+Euh je pars de {start_station} et je vais... attends... à {end_station}.
+Existe-t-il un train de nuit {start_station} {end_station} ?
+Existe-t-il un trajet direct entre {start_station} et {end_station} ?
+Existe-t-il une liaison directe entre {start_station} et {end_station} ?
+Existe-t-il une liaison {start_station} {end_station} ?
+Fais-moi un itinéraire de {start_station} jusqu’à {end_station}.
+Fais-moi un itinéraire de {start_station} à {end_station}.
+Fais-moi un itinéraire train de {start_station} à {end_station}.
+Faites-moi une recherche {start_station} {end_station}.
+Faut que j'aille de {start_station} à {end_station}.
+Faut que je parte de {start_station} pour {end_station}.
+Forfait aller-retour {start_station} à {end_station}.
+Gare de départ pour {end_station} depuis {start_station} ?
+Horaires {start_station} {end_station}.
+Il me faut une facture pour mon trajet {start_station} {end_station}.
+Indique-moi {start_station} à {end_station}.
+Info trafic : train {start_station} {end_station} supprimé ?
+Itinéraire de {start_station} jusqu’à {end_station}
+Itinéraire de {start_station} vers {end_station}
+Itinéraire de {start_station} à {end_station}
+Itinéraire pour {end_station} en partant de {start_station} s'il vous plait.
+Itinéraire {start_station} {end_station}.
+J'ai besoin d'un train {start_station} {end_station}.
+J'ai besoin de voyager {start_station} vers {end_station}.
+J'ai prévu d'aller de {start_station} à {end_station}.
+J'ai un voyage {start_station} {end_station} à faire.
+J'aimerais réserver un train de {start_station} à {end_station}.
+J'envisage {start_station} {end_station}.
+J'irais bien de {start_station} à {end_station}.
+Je bouge de {start_station} vers {end_station}.
+Je cherche le chemin le plus rapide de transport relie {start_station} à {end_station}.?
+Je cherche le chemin le plus rapide de voyager de {start_station} à {end_station}.?
+Je cherche le chemin le plus rapide de {start_station} à {end_station}.?
+Je cherche le moins cher entre {start_station} et {end_station}
+Je cherche un TER au départ de {start_station} à destination de {end_station}.
+Je cherche un départ de {start_station} vers {end_station}.
+Je cherche un itinéraire de {start_station} vers {end_station}?
+Je cherche un train au départ de {start_station} à destination de {end_station}.
+Je cherche un train de la gare de {start_station} à la gare de {end_station}.
+Je cherche un train de {start_station} à {end_station}.
+Je cherche un train {start_station} {end_station}.
+Je cherche un train. Départ {start_station}. Arrivée {end_station}.
+Je cherche un trajet de {start_station} vers {end_station}.
+Je cherche un trajet de {start_station} à {end_station} (oui dans ce sens-là).
+Je cherche un trajet de {start_station} à {end_station}.
+Je cherche une correspondance de {start_station} à {end_station}.
+Je cherche à partir de {start_station} pour aller à {end_station}.
+Je compte aller de {start_station} à {end_station}.
+Je compte me rendre de {start_station} à {end_station}.
+Je compte voyager {start_station} {end_station}.
+Je dois aller de {start_station} jusqu’à {end_station}.
+Je dois aller de {start_station} vers {end_station}.
+Je dois aller de {start_station} à {end_station} en train.
+Je dois aller de {start_station} à {end_station} rapidement.
+Je dois aller de {start_station} à {end_station}.
+Je dois aller à {start_station} en partant de {end_station}.
+Je dois bouger de {start_station} à {end_station}.
+Je dois faire Aix-en-Provence {start_station} → {end_station}.
+Je dois faire {start_station} vers {end_station}.
+Je dois faire {start_station} → {end_station} Rochelle.
+Je dois faire {start_station} → {end_station} en train.
+Je dois faire {start_station} → {end_station}.
+Je dois me rendre de {start_station} à {end_station}.
+Je dois partir de {start_station} vers {end_station}.
+Je dois voyager de {start_station} vers {end_station}.
+Je dois voyager de {start_station} à {end_station} ?
+Je désire me rendre à {end_station} depuis {start_station}.
+Je désire partir de {start_station} à {end_station}.
+Je désire voyager de {start_station} vers {end_station}.
+Je fais l'aller-retour {start_station} {end_station}.
+Je file à {end_station} depuis {start_station}.
+Je m'en vais à {end_station} depuis {start_station}.
+Je me déplace de {start_station} à {end_station}.
+Je me déplace vers {end_station} depuis {start_station}.
+Je me rends de {start_station} vers {end_station}.
+Je pars de {start_station} direction {end_station}.
+Je pars de {start_station} et je descends à {end_station}.
+Je pars de {start_station} et je dois aller à {end_station}.
+Je pars de {start_station} et je dois rejoindre {end_station}.
+Je pars de {start_station} et je rentre de {end_station}.
+Je pars de {start_station} et je vais à {end_station} (ouais classique).
+Je pars de {start_station} et je vais à {end_station} (oui encore).
+Je pars de {start_station} et je vais à {end_station}
+Je pars de {start_station} et je veux arriver à {end_station}.
+Je pars de {start_station} et j’arrive à {end_station}.
+Je pars de {start_station} pour aller à {end_station}.
+Je pars de {start_station} pour arriver à {end_station} (mais formulation différente).
+Je pars de {start_station} pour arriver à {end_station}.
+Je pars de {start_station} pour manger une pizza à {end_station}.
+Je pars de {start_station} pour rejoindre {end_station} (dans ce sens).
+Je pars de {start_station} pour rejoindre {end_station}.
+Je pars de {start_station} pour {end_station}.
+Je pars de {start_station} vers {end_station}
+Je pars direction {end_station} depuis {start_station}.
+Je pars et je reviens {start_station} {end_station}.
+Je pars vers {end_station} de {start_station}.
+Je pense aller de {start_station} à {end_station}.
+Je pense partir de {start_station} pour {end_station}.
+Je planifie un {start_station} {end_station}.
+Je prends le train {start_station} {end_station}.
+Je prends un train de {start_station} pour {end_station}.
+Je prévois de partir de {start_station} pour {end_station}.
+Je prévois un voyage {start_station} {end_station}.
+Je recherche {start_station} {end_station}.
+Je regarde pour un {start_station} {end_station}.
+Je reviens le même jour de {end_station} à {start_station}.
+Je réserve un {start_station} à {end_station}.
+Je souhaite aller à {end_station} de {start_station}.
+Je souhaite connaître le chemin de {start_station} à {end_station}?
+Je souhaite partir de {start_station} direction {end_station}.
+Je souhaite partir vers {end_station} de {start_station}.
+Je souhaite réserver {start_station} {end_station}.
+Je souhaite un billet {start_station} vers {end_station}.
+Je souhaite voyager de {start_station} à {end_station}.
+Je suis à {start_station} et je dois rejoindre {end_station}.
+Je suis à {start_station} et je veux aller à {end_station}.
+Je vais aller de {start_station} vers {end_station}.
+Je vais de {start_station} à {end_station}
+Je vais devoir aller de {start_station} vers {end_station}.
+Je vais faire le trajet {start_station} {end_station}.
+Je vais faire {start_station} à {end_station}.
+Je vais me déplacer de {start_station} vers {end_station}.
+Je vais partir de {start_station} vers {end_station}.
+Je vais prendre le train {start_station} {end_station}.
+Je vais prendre {start_station} vers {end_station}.
+Je vais réserver un billet {start_station} {end_station}.
+Je vais réserver {start_station} vers {end_station}.
+Je vais voyager {start_station} vers {end_station}.
+Je vais à {end_station} depuis {start_station} voir ma tante Florence.
+Je vais à {end_station} en partant de {start_station}.
+Je veux aller de {start_station} jusqu’à {end_station}
+Je veux aller de {start_station} à {end_station} (encore)
+Je veux aller de {start_station} à {end_station} (pas en voiture).
+Je veux aller de {start_station} à {end_station} (version simple).
+Je veux aller de {start_station} à {end_station}
+Je veux aller à {end_station} depuis {start_station} pour boire un verre.
+Je veux consulter les trains {start_station} à {end_station}.
+Je veux consulter {start_station} {end_station}.
+Je veux emmener mon chat de {start_station} à {end_station}
+Je veux faire {start_station} {end_station} sans correspondance.
+Je veux faire {start_station} → {end_station} en train.
+Je veux faire {start_station} → {end_station}.
+Je veux le train {start_station} vers {end_station}.
+Je veux les trains {start_station} à {end_station}.
+Je veux me déplacer de {start_station} vers {end_station}.
+Je veux me rendre de {start_station} à {end_station}.
+Je veux partir de {start_station} et arriver à {end_station}
+Je veux partir vers {end_station} depuis {start_station}.
+Je veux partir {start_station} {end_station}.
+Je veux prendre un train {start_station} {end_station}.
+Je veux rejoindre {start_station} au départ de {end_station}.
+Je veux réserver {start_station} {end_station}.
+Je veux un aller-retour de {start_station} à {end_station}.
+Je veux un billet de {start_station} à {end_station}.
+Je veux un billet depuis {start_station} pour {end_station}.
+Je veux un billet {start_station} {end_station}.
+Je veux un itinéraire de {start_station} jusqu’à {end_station}.
+Je veux un itinéraire de {start_station} à {end_station}.
+Je veux un itinéraire départ {start_station} arrivée {end_station}.
+Je veux un train de {start_station} jusqu’à {end_station}.
+Je veux un train de {start_station} à {end_station}.
+Je veux un trajet de {start_station} à {end_station}.
+Je veux une place côté fenêtre pour {start_station} {end_station}.
+Je veux voir les trains {start_station} {end_station}.
+Je veux voyager de {start_station} jusqu'à {end_station}.
+Je veux voyager de {start_station} à {end_station}
+Je voudrais aller de {start_station} vers {end_station}.
+Je voudrais partir de {start_station} pour {end_station}.
+Je voudrais partir de {start_station} à {end_station} et revenir.
+Je voudrais savoir comment aller de {start_station} à {end_station}?
+Je voudrais un itinéraire au départ de {start_station} jusqu’à {end_station}.
+Je voudrais un train {start_station} vers {end_station}.
+Je voudrais un trajet de {start_station} à {end_station}.
+Je voudrais voir {start_station} {end_station}.
+Je voudrais voyager de {start_station} à {end_station}.
+Je vous saurais gré de bien vouloir réserver un passage de {start_station} à {end_station}.
+Je voyage avec mes enfants de {start_station} jusqu'à {end_station}.
+J’ai besoin d’aller de {start_station} jusqu’à {end_station}.
+J’ai besoin d’un billet de {start_station} pour {end_station}.
+J’ai besoin d’un billet de {start_station} à {end_station}.
+J’ai besoin d’un trajet de {start_station} vers {end_station}.
+J’ai besoin d’un trajet de {start_station} à {end_station}.
+J’aimerais un trajet de {start_station} à {end_station}.
+La gare de {end_station} est-elle loin si je viens de {start_station} ?
+Le premier train qui part de {start_station} pour {end_station} c'est lequel ?
+Le prochain train {start_station} {end_station}.
+Le train {start_station} {end_station} part quand ?
+Les trains sont fréquents {start_station} vers {end_station} ?
+Liaison {start_station} {end_station}.
+Liste les trains {start_station} {end_station}.
+Me rendre à {end_station} depuis {start_station}.
+Meilleur horaire pour {start_station} {end_station} ?
+Mets-moi un itinéraire de {start_station} jusqu’à {end_station}.
+Mets-moi un train de {start_station} à {end_station}.
+Mets-moi un trajet de {start_station} vers {end_station}.
+Modification de billet {start_station} à {end_station} ?
+Montre les options {start_station} vers {end_station}.
+Montre {start_station} à {end_station}.
+Montre-moi {start_station} vers {end_station}.
+Montrez les liaisons {start_station} {end_station}.
+Montrez-moi les horaires {start_station} {end_station}.
+Non en fait je veux faire {start_station} vers {end_station}.
+Note de frais : billet train {start_station} {end_station}.
+Offre spéciale {start_station} {end_station} ?
+On part de {start_station} pour {end_station}.
+On peut faire {start_station} {end_station} en train ?
+On veut aller de {start_station} à {end_station}.
+Organise-moi un trajet depuis {start_station} jusqu’à {end_station}.
+Où trouver un {start_station} {end_station} ?
+Par où passer pour aller de {start_station} à {end_station} ?
+Par quel moyen aller de {start_station} à {end_station} ?
+Peux-tu afficher {start_station} {end_station} ?
+Peux-tu chercher {start_station} {end_station} ?
+Peux-tu me dire comment aller de {start_station} à celle de {end_station} ?
+Peux-tu me dire comment aller de {start_station} à {end_station} ?
+Peux-tu me montrer {start_station} à {end_station} ?
+Peux-tu me proposer un itinéraire de {start_station} à {end_station} ?
+Peux-tu m’indiquer le chemin pour aller de {start_station} à {end_station} ?
+Pour aller à {end_station} depuis {start_station}.
+Pour un trajet de {start_station} à {end_station}
+Pouvez-vous me trouver un train {start_station} {end_station} ?
+Premier train du matin {start_station} {end_station} ?
+Prix aller-retour {start_station} {end_station}.
+Prix pour revenir de {end_station} à {start_station}.
+Promotion sur {start_station} à {end_station} ?
+Propose des trains {start_station} {end_station}.
+Propose un itinéraire de {start_station} à {end_station}.
+Propose un train de {start_station} à {end_station}.
+Propose un trajet {start_station} vers {end_station}.
+Propose une liaison de {start_station} à {end_station}.
+Propose-moi un train de {start_station} jusqu’à {end_station}.
+Propose-moi un trajet depuis {start_station} vers {end_station}.
+Propose-moi un {start_station} {end_station}.
+Qu'est-ce qu'il y a comme train {start_station} {end_station} ?
+Qu'est-ce qu'on a pour {start_station} {end_station} ?
+Quand part le prochain {start_station} {end_station} ?
+Que propose-t-on pour {start_station} à {end_station} ?
+Quel est le chemin entre la {start_station} et celle de {end_station} ?
+Quel est le chemin entre la {start_station} et {end_station} ?
+Quel est le chemin entre {start_station} et {end_station} ?
+Quel est le chemin le plus rapide entre {start_station} et {end_station} ?
+Quel est le meilleur itinéraire de {start_station} à celle de {end_station} ?
+Quel est le meilleur itinéraire de {start_station} à {end_station} ?
+Quel est le meilleur itinéraire pour aller de {start_station} à {end_station} ?
+Quel est le meilleur moyen d’aller de {start_station} à {end_station} ?
+Quel est le meilleur train {start_station} {end_station} ?
+Quel est le prix du billet {start_station} {end_station} ?
+Quel est le train le plus rapide pour faire {start_station} {end_station} ?
+Quel est le trajet conseillé entre {start_station} et {end_station} ?
+Quel est le trajet entre la {start_station} et {end_station} ?
+Quel est le trajet entre {start_station} et {end_station} ?
+Quel est le trajet le plus simple entre {start_station} et {end_station} ?
+Quel est le trajet optimal entre {start_station} et {end_station} ?
+Quel itinéraire entre {start_station} et {end_station} ?
+Quel itinéraire existe entre {start_station} et {end_station} ?
+Quel itinéraire pour aller de {start_station} à {end_station} ?
+Quel itinéraire pour voyager de {start_station} à {end_station} ?
+Quel itinéraire relie la gare de {start_station} à celle de {end_station} ?
+Quel itinéraire relie {start_station} à {end_station} ?
+Quel moyen de transport relie {start_station} à {end_station} ?
+Quel train pour {end_station} depuis {start_station} ?
+Quel trajet existe entre {start_station} et {end_station} ?
+Quel trajet permet de voyager de {start_station} à {end_station} ?
+Quel trajet permet d’aller de {start_station} à {end_station} ?
+Quel trajet relie {start_station} et celle de {end_station} ?
+Quel trajet relie {start_station} et {end_station} ?
+Quel type de train va de {start_station} à {end_station} ?
+Quelle est la distance entre {start_station} et {end_station} ?
+Quelle est la distance {start_station} {end_station} ?
+Quelle est la meilleure route pour rejoindre {start_station} depuis {end_station} ?
+Quelle est la route entre {start_station} et {end_station} ?
+Quelle est la solution pour aller de {start_station} à {end_station} ?
+Quelle liaison entre {start_station} et {end_station} ?
+Quelle liaison existe entre la {start_station} et la {end_station} ?
+Quelle liaison existe entre la {start_station} et {end_station} ?
+Quelle liaison existe entre {start_station} et {end_station} ?
+Quelle liaison pour aller de {start_station} à {end_station} ?
+Quelle liaison pour voyager de la gare du {start_station} à {end_station} ?
+Quelle liaison pour voyager de la {start_station} à {end_station} ?
+Quelle liaison pour voyager de {start_station} à {end_station} ?
+Quelle option pour aller de {start_station} à {end_station} ?
+Quelle option pour aller de la {start_station} à {end_station} ?
+Quelle option pour voyager de {start_station} à {end_station} ?
+Quelle route entre {start_station} et {end_station} ?
+Quelle route existe entre {start_station} et {end_station} ?
+Quelle route permet d’aller de {start_station} à {end_station} ?
+Quelle route pour aller de {start_station} à {end_station} ?
+Quelle route pour rejoindre {start_station} depuis {end_station} ?
+Quelle route pour voyager de {start_station} à {end_station} ?
+Quelle solution pour aller de {start_station} à {end_station} ?
+Quelle solution pour voyager de {start_station} à {end_station} ?
+Quelles options de transport pour aller de {start_station} à gare du {end_station} ?
+Quelles options de transport pour aller de {start_station} à {end_station} ?
+Quelles sont les options {start_station} à {end_station} ?
+Quelles sont les possibilités de trajet entre {start_station} et {end_station} ?
+Quels horaires pour {start_station} {end_station} ?
+Quels trains vont de {start_station} à {end_station} ?
+Quoi de disponible {start_station} {end_station} ?
+Recherche train {start_station} {end_station}.
+Recherche un billet {start_station} à {end_station}.
+Recherche {start_station} à {end_station}.
+Regarde les trains de {start_station} à {end_station}
+Remboursement possible {start_station} {end_station} ?
+Restauration dans le train {start_station} {end_station} ?
+Retard actuel {start_station} {end_station} ?
+Retour flexible {start_station} vers {end_station}.
+Retour le soir {start_station} vers {end_station}.
+Réservation aller-retour {start_station} vers {end_station}.
+Réservation {start_station} {end_station}.
+Réserve un billet de {start_station} pour {end_station}.
+Réserver un trajet {start_station} vers {end_station}.
+Réservez-moi {start_station} {end_station}.
+Salut ! Train {start_station} {end_station} pour demain stp ?
+Train au départ de {start_station} et arrivée à {end_station}
+Train au départ de {start_station} pour {end_station}
+Train de {start_station} vers {end_station}
+Train de {start_station} à {end_station}
+Train direct {start_station} {end_station} ?
+Train le moins cher {start_station} {end_station} ?
+Train le plus rapide {start_station} vers {end_station} ?
+Train pour {end_station} depuis {start_station}.
+Train {start_station} {end_station} pour demain.
+Trains disponibles {start_station} {end_station}.
+Trajet aller-retour entre {start_station} et {end_station}.
+Trajet de {start_station} jusqu’à {end_station}
+Trajet de {start_station} à {end_station}
+Trajet en train de {start_station} vers {end_station}.
+Trajet train de {start_station} à {end_station}
+Trajet {start_station} {end_station}.
+Travaux en cours {start_station} à {end_station} ?
+Trouve les trains {start_station} vers {end_station}.
+Trouve un billet de {start_station} pour {end_station}.
+Trouve un billet de {start_station} à {end_station}.
+Trouve un train de {start_station} jusqu’à {end_station}.
+Trouve un train de {start_station} vers {end_station}.
+Trouve un train de {start_station} à {end_station}.
+Trouve un trajet de {start_station} à {end_station}.
+Trouve un trajet {start_station} {end_station}.
+Trouve {start_station} vers {end_station}.
+Trouve-moi un billet {start_station} {end_station}.
+Trouve-moi un train de la gare de {start_station} à la gare de {end_station}.
+Trouve-moi un train de {start_station} à {end_station}.
+Trouve-moi un trajet de la gare de {start_station} à la gare du {end_station}.
+Trouve-moi un trajet de {start_station} à {end_station}
+Trouver un train {start_station} {end_station}.
+Trouvez un train {start_station} à {end_station}.
+Trouvez-moi une place {start_station} {end_station}.
+Tu me trouves un train de {start_station} direction {end_station} ?
+Tu peux chercher un billet de {start_station} à {end_station} ?
+Tu peux me sortir les options de {start_station} à {end_station} ?
+Tu peux me trouver un train de {start_station} jusqu’à {end_station} ?
+Tu peux me trouver un train {start_station} {end_station} ?
+Un aller simple {start_station} {end_station}.
+Un aller-retour rapide {start_station} {end_station}.
+Un billet de {start_station} à {end_station}
+Un billet pour {end_station} au départ de {start_station}.
+Un billet première classe de {start_station} à {end_station} svp.
+Un départ depuis {start_station} pour arriver à {end_station}
+Un train de {start_station} vers {end_station}
+Un train de {start_station} à {end_station}
+Un train qui va de {start_station} à {end_station}.
+Un train {start_station} {end_station} svp.
+Un trajet depuis {start_station} vers {end_station}
+Un voyage de {start_station} vers {end_station}.
+Un {start_station} {end_station} rapidement.
+Urgence je dois absolument être à {end_station} ce soir je pars de {start_station}.
+Vite il me faut un train {start_station} {end_station} je suis en retard !
+Voyage aller-retour {start_station} vers {end_station}.
+Voyage {start_station} {end_station}.
+Voyager jusqu'à {end_station} depuis {start_station}.
+Vélo accepté {start_station} {end_station} ?
+Y a du wifi dans le train {start_station} {end_station} ?
+Y a pas un direct {start_station} {end_station} qui part tout de suite ?
+Y a quoi comme train {start_station} {end_station} ?
+Y a quoi comme trains de {start_station} à {end_station} ?
+Y a quoi pour {start_station} {end_station} ?
+Y a-t-il des correspondances entre {start_station} et {end_station} ?
+Y a-t-il des correspondances {start_station} {end_station} ?
+Y a-t-il des trains {start_station} {end_station} ?
+Y a-t-il encore des places {start_station} {end_station} ?
+Y a-t-il un train rapide {start_station} {end_station} ?
+{start_station} direction {end_station}.
+{start_station} puis {end_station}.
+{start_station} vers {end_station} s'il vous plaît.
+{start_station} {end_station} aller-retour le même jour.
+{start_station} {end_station} avec retour.
+{start_station} à {end_station} en train.
+{start_station} à {end_station}. C'est possible ?
+À quelle gare j'arrive à {end_station} depuis {start_station} ?
+À quelle heure arrive-t-on à {end_station} depuis {start_station} ?
+Ça coûte combien {start_station} à {end_station} ?
+État du trafic {start_station} vers {end_station} ?
