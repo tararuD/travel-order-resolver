@@ -35,7 +35,7 @@ Two things to keep in mind:
 - The test sentences are generated the same way as the training ones. Real users would give a lower score.
 - I made small changes to the dataset after these measures. The dictionary now scores 66.3% instead of 65.6%.
 
-The [full report](docs/REPORT.md) explains the choices behind each step.
+The [full report](docs/REPORT.pdf) explains the choices behind each step.
 
 ## Try it
 
